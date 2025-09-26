@@ -1,0 +1,1 @@
+EmbeddingGemma is a compact on-device embedding model optimized for mobile-first RAG pipelines. It supports Matryoshka representation to flexibly truncate embeddings to 128, 256, 512, or 768 dimensions. With a 2K token context window and quantization-aware training, it can run under 200MB of RAM.
